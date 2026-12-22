@@ -8,8 +8,8 @@ description: "NATS microservices for Pravel (Rust), Transport.NATS of @nestjs/mi
 ## Install
 
 ```toml
-pravel = { git = "https://github.com/praveldev/pravel", features = ["microservices"] }
-pravel-transport-nats = { git = "https://github.com/praveldev/transport-nats" }
+pravel = { version = "0.1.0", features = ["microservices"] }
+pravel-transport-nats = "0.1.0"
 ```
 
 Or `pravel add pravel-transport-nats`; then enable the feature `microservices` of `pravel` yourself. The crate has no features.

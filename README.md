@@ -1,4 +1,4 @@
-![Pravel NATS: messages between services over NATS](assets/banner.png)
+![Pravel NATS: messages between services over NATS](https://raw.githubusercontent.com/praveldev/transport-nats/main/assets/banner.png)
 
 # Pravel Transport for NATS
 
@@ -6,13 +6,13 @@
 [![License: MIT OR Apache-2.0](https://img.shields.io/badge/license-MIT%20OR%20Apache--2.0-blue.svg)](#license)
 [![Rust 1.100+](https://img.shields.io/badge/rust-1.100%2B-orange.svg)](Cargo.toml)
 
-> **Status: in development and not ready for production.** `pravel-transport-nats` is an extension of [Pravel](https://github.com/praveldev/pravel), a Rust framework with the structure of NestJS. It is not on crates.io, and its API may change before 1.0.
+> **Status: in development and not ready for production.** `pravel-transport-nats` is an extension of [Pravel](https://github.com/praveldev/pravel), a Rust framework with the structure of NestJS. Its API may change before 1.0.
 
 `pravel-transport-nats` is `Transport.NATS` of NestJS. Handlers, `ClientProxy` and patterns are those of the microservices of pravel, which use TCP by default. It was run with NestJS 12.7.4 services in both directions, over NATS 2: requests, errors, events and patterns that are objects. The Rust blocks on this page are doctests that compile and do not connect.
 
 ```toml
-pravel = { git = "https://github.com/praveldev/pravel", features = ["microservices"] }
-pravel-transport-nats = { git = "https://github.com/praveldev/transport-nats" }
+pravel = { version = "0.1.0", features = ["microservices"] }
+pravel-transport-nats = "0.1.0"
 ```
 
 ## A service
